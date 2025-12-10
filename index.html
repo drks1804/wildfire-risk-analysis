@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Wildfire</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background">
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    
+    <div class="login-container">
+        <form id="loginForm">
+            <h3>Login Here</h3>
+
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" placeholder="Enter your username" id="username" required>
+            </div>
+
+            <div class="location-status" id="locationStatus">
+                <div class="loader"></div> Detecting location...
+            </div>
+
+            <input type="hidden" id="latitude" name="latitude">
+            <input type="hidden" id="longitude" name="longitude">
+
+            <button type="submit">Log In</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
